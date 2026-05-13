@@ -1,0 +1,13 @@
+<view class="title">视图容器组件view的用法</view>
+<view class="demo-box">
+  <view>(1)子容器可以向父容器传播</view>
+  <view class="view-parent" hover-class="view-hover">我是父容器
+    <view class="view-son" hover-class="view-hover">我是子容器</view>
+  </view>
+</view>
+<view class="demo-box">
+  <view>(2)阻止子容器向父容器传播</view>
+  <view class="view-parent" hover-class="view-hover">我是父容器
+    <view class="view-son" hover-class="view-hover" hover-stop-propagation>我是子容器</view>
+  </view>
+</view>

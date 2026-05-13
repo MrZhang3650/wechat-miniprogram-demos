@@ -1,0 +1,13 @@
+<view class="container">
+  <view class="input-container">
+    <text>输入三角形的三边：</text>
+    <input type="number" placeholder="请输入第一条边" bindinput="inputSideA" />
+    <input type="number" placeholder="请输入第二条边" bindinput="inputSideB" />
+    <input type="number" placeholder="请输入第三条边" bindinput="inputSideC" />
+  </view>
+  <button type="primary" bindtap="calculate">计算面积</button>
+  <view class="result-container">
+    <text>三角形面积：</text>
+    <text>{{area}}</text>
+  </view>
+</view>

@@ -1,0 +1,9 @@
+swiper{
+  height: 300rpx;
+}
+.swiper-item{
+  height: 300rpx;
+  line-height: 300rpx;
+  background-color: aqua;
+  font-size: 30pt;
+}

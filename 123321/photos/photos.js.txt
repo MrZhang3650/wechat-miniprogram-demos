@@ -1,0 +1,43 @@
+chooseimage:function(){
+ var that=this
+  wx:wx.chooseImage({
+    count:1,
+    sizeType:['original','compressed'],
+    sourceType:['album','camera'],
+    success:function(res){
+      var tempFilePaths=res.tempFilePaths
+      that.setData({src:tempFilePaths[0]})
+    }
+  })
+
+},
+previewImage:function(){
+var that=this
+wx.previewImage({
+  urls: [this.data.src],
+})
+
+},
+getimageInfo:function(){
+ var that=this
+ wx.getImageInfo({
+   src: this.data.src,
+   success:function(res){
+     wx.showToast({
+       title: '宽'+res.width+'高'+res.height,
+       icon:'none'
+     })
+   }
+ })
+},
+saveImage(){
+var that=this
+  wx.saveImageToPhotosAlbum({
+    filePath: that.data.src,
+    success:function(){
+      wx.showToast({
+        title: '保存成功',
+      })
+    }
+  })
+},

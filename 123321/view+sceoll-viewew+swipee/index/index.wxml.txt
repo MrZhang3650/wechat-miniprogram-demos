@@ -1,0 +1,6 @@
+<view class="demo-box">
+  <view class="title">一、视图容器组件</view>
+  <navigator url="/pages/view/view">1、view</navigator>
+  <navigator url="/pages/scroll-view/scroll-view">2、scroll-view</navigator>
+  <navigator url="/pages/swiper/swiper">3、swiper</navigator>
+</view>

@@ -1,0 +1,26 @@
+ /**
+   * 页面的初始数据
+   */
+  data: {
+    phoneBrand: '',
+    phoneModel: '',
+    os: '',
+    platform: ''
+  },
+  getSystemInfo: function() {
+    const systemInfo = wx.getSystemInfoSync();
+    this.setData({
+      phoneBrand: systemInfo.brand,
+      phoneModel: systemInfo.model,
+      os: systemInfo.system,
+      platform: systemInfo.platform
+    });
+  },
+  clearInfo: function() {
+    this.setData({
+      phoneBrand: '',
+      phoneModel: '',
+      os: '',
+      platform: ''
+    });
+  },

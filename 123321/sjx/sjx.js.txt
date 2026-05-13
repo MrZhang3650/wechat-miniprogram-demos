@@ -1,0 +1,32 @@
+/**
+   * 页面的初始数据
+   */
+  data: {
+    a: 0,
+    b: 0,
+    c: 0,
+    area: ''
+  },
+  inputSideA(e) {
+    this.setData({ a: Number(e.detail.value) });
+  },
+  inputSideB(e) {
+    this.setData({ b: Number(e.detail.value) });
+  },
+  inputSideC(e) {
+    this.setData({ c: Number(e.detail.value) });
+  },
+  calculate() {
+    const { a, b, c } = this.data;
+    if (a + b > c && a + c > b && b + c > a) {
+      const p = (a + b + c) / 2;
+      const area = Math.sqrt(p * (p - a) * (p - b) * (p - c)).toFixed(2);
+      this.setData({ area: area });
+    } else {
+      wx.showToast({
+        title: '输入的三边不能构成三角形',
+        icon: 'none'
+      });
+      this.setData({ area: '' });
+    }
+  },

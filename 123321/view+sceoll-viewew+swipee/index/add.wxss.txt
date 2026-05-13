@@ -1,0 +1,24 @@
+.container{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-size: 34rpx;
+  text-align: center;
+  padding: 10rpx;
+  min-height: 100%;
+}
+.demo-box{
+  margin: 15rpx;
+  padding: 15rpx;
+  border: 1rpx solid silver;
+}
+.title{
+  font-size: 40rpx;
+  text-align: center;
+  margin: 15rpx;
+}
+navigator{
+  margin: 15rpx;
+  text-align: left;
+  border-bottom: 1rpx solid silver;
+}

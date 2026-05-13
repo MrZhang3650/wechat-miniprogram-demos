@@ -1,0 +1,9 @@
+<!--pages/compass/compass.wxml-->
+<view class="container">
+  <view class="title">调用罗盘数据</view>
+  <view class="demo-box">
+    <view>获取罗盘信息</view>
+      <view>当前方向是:</view>
+        <view>{{compass}}°</view>
+  </view>
+</view>

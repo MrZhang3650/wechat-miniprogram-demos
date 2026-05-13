@@ -1,0 +1,11 @@
+/**
+   * 页面的初始数据
+   */
+  data: {
+    images:[
+      '/images/0172db6b954a5054462fdf7cc10cd040_0.png',
+      '/images/c6f194629c6e772f8ab3d2a6b4c6c694_0.png',
+      '/images/ec6d1577a0cf1a5580bc88b6e118bdca_0.png',
+      '/images/fd90c8d85c0c95e3da849dfad4268dda_0.png'
+    ]
+  },

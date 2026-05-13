@@ -1,0 +1,8 @@
+<view class="container">
+  <!-- swiper 轮播图组件 -->
+  <swiper class="swiper" indicator-dots="true" autoplay="true" interval="3000" circular="true">
+    <swiper-item wx:for="{{images}}" wx:key="index">
+      <image class="swiper-image" src="{{item}}" mode="aspectFill" />
+    </swiper-item>
+  </swiper>
+</view>

@@ -1,0 +1,33 @@
+<view class="title">1、视图容器swiper的用法</view>
+<view class="demo-box">
+  <view  class="title">使用带文字的view作为翻页内容</view>
+  <swiper class="swipers" indicator-dots autoplay interval="5000" duration="500" circular>
+    <swiper-item>
+      <view class="swiper-item">第一页</view>
+    </swiper-item>
+    <swiper-item>
+      <view class="swiper-item">第二页</view>
+    </swiper-item>
+    <swiper-item>
+      <view class="swiper-item">第三页</view>
+    </swiper-item>
+  </swiper>
+</view>
+<!--使用图片作为翻页内容-->
+<view class="demo-box">
+  <view class="title">使用图片作为翻页内容</view>
+  <swiper indicator-dots autoplay interval="2000" next-margin="100px" easing-function="easeInOutCubic">
+    <swiper-item>
+      <image src="/pages/image/山水和鸟鸣.png" mode="scaleToFill"/>
+    </swiper-item>
+    <swiper-item>
+      <image src="/pages/image/插画元素_鸟.png" mode="scaleToFill"/>
+    </swiper-item>
+    <swiper-item>
+      <image src="/pages/image/插画元素_鼓.png" mode="scaleToFill"/>
+    </swiper-item>
+    <swiper-item>
+      <image src="/pages/image/橙光山水.png" mode="scaleToFill"/>
+    </swiper-item>
+  </swiper>
+</view>

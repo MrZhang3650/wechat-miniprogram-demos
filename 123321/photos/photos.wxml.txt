@@ -1,0 +1,16 @@
+<!-- 学号
+  姓名
+  功能
+  日期
+-->
+<view class="container">
+<view class="title">图片管理</view>
+<view class="demo-box">
+<view>图片管理综合应用</view>
+<button bind:tap="chooseimage">选择图片</button>
+<image src="{{src}}" mode="widthFix" ></image>
+<button type="primary" size="mini" bind:tap="previewImage">预览图片</button>
+<button type="primary" size="mini" bind:tap="getimageInfo">图片信息</button>
+<button type="primary" size="mini" bind:tap="saveImage">保存图片</button>
+</view>
+</view>

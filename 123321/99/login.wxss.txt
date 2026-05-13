@@ -1,0 +1,14 @@
+.pageview{
+  width: 100%;
+  height: 1000rpx;
+}
+.lineview{
+  width: 100%;
+  height: 5%;
+  display: flex;
+}
+.columnview{
+  width: 10%;
+  height: 100%;
+  font-size: 10px;
+}

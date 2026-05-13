@@ -1,0 +1,13 @@
+<!-- pages/index/index.wxml -->
+<view class="container">
+  <view class="input-container">
+    <text>输入一个整数n：</text>
+    <input type="number" placeholder="请输入整数n" bindinput="inputNumber" />
+  </view>
+  <button type="primary" bindtap="findPrimes">查找素数</button>
+  <view class="result-container">
+    <block wx:for="{{primes}}" wx:key="unique">
+      <text>{{item}},</text>
+    </block>
+  </view>
+</view>

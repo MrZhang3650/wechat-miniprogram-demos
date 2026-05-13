@@ -1,0 +1,40 @@
+/**
+   * 页面的初始数据
+   */
+  data: {
+    number: '', // 用户输入的整数
+    primes: []  // 存储素数的数组
+  },
+  inputNumber(e) {
+    this.setData({ number: e.detail.value });
+  },
+  findPrimes() {
+    const n = parseInt(this.data.number, 10);
+    if (isNaN(n) || n <= 0) {
+      wx.showToast({
+        title: '请输入一个正整数',
+        icon: 'none'
+      });
+      this.setData({ primes: [] });
+      return;
+    }
+
+    const primes = [];
+    for (let i = 2; i <= n; i++) {
+      if (this.isPrime(i)) {
+        primes.push(i);
+      }
+    }
+
+    this.setData({ primes });
+  },
+  isPrime(num) {
+    if (num <= 1) return false;
+    if (num <= 3) return true;
+    if (num % 2 === 0 || num % 3 === 0) return false;
+  
+    for (let i = 5; i * i <= num; i += 6) {
+      if (num % i === 0 || num % (i + 2) === 0) return false;
+    }
+    return true;
+  },

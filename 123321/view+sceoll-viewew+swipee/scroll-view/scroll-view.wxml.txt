@@ -1,0 +1,17 @@
+<view class="title">视图容器scroll-view的应用</view>
+<view class="demo-box">
+  <view class="title">(1)纵向滚动</view>
+  <scroll-view scroll-y="{{true}}">
+    <view class="scroll-item-y">1</view>
+    <view class="scroll-item-y">2</view>
+    <view class="scroll-item-y">3</view>
+  </scroll-view>
+</view>
+<view class="demo-box">
+  <view class="title">(2)横向滚动</view>
+  <scroll-view scroll-x="{{true}}">
+    <view class="scroll-item-x">1</view>
+    <view class="scroll-item-x">2</view>
+    <view class="scroll-item-x">3</view>
+  </scroll-view>
+</view>

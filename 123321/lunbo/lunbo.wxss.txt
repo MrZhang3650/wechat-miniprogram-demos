@@ -1,0 +1,17 @@
+/* 页面容器 */
+.container {
+  padding: 20px;
+}
+
+/* swiper 容器 */
+.swiper {
+  width: 100%;
+  height: 200px; /* 设置轮播图的高度 */
+  border-radius: 10px; /* 可选：设置圆角 */
+}
+
+/* swiper 中的图片 */
+.swiper-image {
+  width: 100%;
+  height: 100%;
+}
